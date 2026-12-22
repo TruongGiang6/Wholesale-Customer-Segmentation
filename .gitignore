@@ -1,0 +1,16 @@
+# Môi trường Python
+venv/
+.venv/
+
+# File Python sinh tự động
+__pycache__/
+*.pyc
+
+# Môi trường và thông tin bí mật
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Cấu hình VS Code cá nhân
+.vscode/
